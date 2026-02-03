@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wristwear Studios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Open Sans', sans-serif;
+            background-color: #fdfaf6;
+            color: #1c1c1c;
+        }
+        header {
+            background-color: #1c1c1c;
+            color: #d4af37;
+            padding: 30px 20px;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 10px;
+        }
+        nav a {
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1530305400105-ff3f11d5e422?auto=format&fit=crop&w=1650&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin: 10px 0 20px 0;
+        }
+        .hero button {
+            background-color: #d4af37;
+            color: #1c1c1c;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section h2 {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 40px;
+            color: #1c1c1c;
+        }
+        .collections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card h3 {
+            margin: 15px 0 10px 0;
+            font-family: 'Playfair Display', serif;
+            color: #1c1c1c;
+        }
+        .card p {
+            font-size: 0.95em;
+            margin: 0 15px 15px 15px;
+        }
+        .card button {
+            background-color: #d4af37;
+            color: #1c1c1c;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #1c1c1c;
+            color: #d4af37;
+            font-size: 0.85em;
+        }
+        @media(max-width: 600px) {
+            .hero h1 { font-size: 2em; }
+            .hero p { font-size: 1em; }
+        }
+    </style>
+</head>
+<body><header>
+    Wristwear Studios
+    <nav>
+        <a href="#watches">Watches</a>
+        <a href="#wardrobe">Wardrobe</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#shoes">Shoes</a>
+        <a href="#about">About</a>
+    </nav>
+</header><section class="hero">
+    <h1>Timeless Fashion. Curated Watches & Accessories.</h1>
+    <p>Discover luxury style inspiration and shop curated pieces from Amazon.</p>
+    <button onclick="document.getElementById('collections').scrollIntoView();">Shop the Collection</button>
+</section><section class="section" id="collections">
+    <h2>Curated Collections</h2>
+    <div class="collections">
+        <div class="card" id="watches">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Luxury Watches">
+            <h3>Watches</h3>
+            <p>Classic timepieces from Casio, Seiko, and Rolex-inspired styles. Elevate your wristwear with timeless elegance.</p>
+            <button onclick="window.open('#','_blank')">Shop Watches</button>
+        </div>
+        <div class="card" id="wardrobe">
+            <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=800&q=80" alt="Wardrobe">
+            <h3>Wardrobe</h3>
+            <p>Refined wardrobe essentials: tailored trousers, luxury knitwear, and wardrobe staples for every occasion.</p>
+            <button onclick="window.open('#','_blank')">Shop Wardrobe</button>
+        </div>
+        <div class="card" id="accessories">
+            <img src="https://images.unsplash.com/photo-1555529669-2e3f89dfb7e2?auto=format&fit=crop&w=800&q=80" alt="Accessories">
+            <h3>Accessories</h3>
+            <p>Leather goods, subtle jewelry, and accessories to complete your classic style.</p>
+            <button onclick="window.open('#','_blank')">Shop Accessories</button>
+        </div>
+        <div class="card" id="shoes">
+            <img src="https://images.unsplash.com/photo-1528701800487-476d2c2f0d68?auto=format&fit=crop&w=800&q=80" alt="Shoes">
+            <h3>Shoes</h3>
+            <p>Step into sophistication with timeless footwear crafted for style and comfort.</p>
+            <button onclick="window.open('#','_blank')">Shop Shoes</button>
+        </div>
+    </div>
+</section><section class="section" id="about">
